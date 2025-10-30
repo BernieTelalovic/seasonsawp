@@ -1,6 +1,6 @@
-# seasonswap (skeleton)
+# seasonswap
 
-C++20 skeleton for a pixel color swap tool (green ↔ red)
+C++20 skeleton for a pixel color swap tool (green <-> red)
 
 ## Build
 ```sh
