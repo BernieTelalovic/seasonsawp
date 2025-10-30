@@ -1,0 +1,5 @@
+[metrics.euclidean]
+space = "Lab"
+wL = 1.0
+wC = 1.0
+wH = 1.0

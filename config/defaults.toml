@@ -1,0 +1,49 @@
+[bands.green]
+center_deg = 120.0
+half_width_deg = 60.0
+sat_min = 0.15
+val_min = 0.10
+
+[bands.red_orange]
+# wrap-around range for red/orange
+range_deg = [310.0, 360.0, 0.0, 50.0]
+sat_min = 0.25
+val_min = 0.20
+
+[bands.blue_protect]
+center_deg = 210.0
+half_width_deg = 25.0
+sat_min = 0.20
+val_min = 0.20
+
+[bands.gray_protect]
+center_deg = 0.0
+half_width_deg = 180.0
+sat_min = 0.05
+val_min = 0.05
+
+[dominance]
+green_min_frac = 0.050
+red_min_frac   = 0.050
+
+[metrics.euclidean]
+space = "Lab"
+wL = 1.0
+wC = 1.0
+wH = 1.0
+
+[metrics.ciede2000]
+kL = 4.0
+kC = 4.0
+kH = 1.6
+
+[golden]
+deltaE_mean_max = 0.5
+deltaE_max_max  = 2.0
+require_exact_indices = false
+
+[mapping]
+deltaE_tol   = 80.0
+hue_strength = 1.0
+protect_blue = true
+protect_gray = true
